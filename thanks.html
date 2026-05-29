@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-N2Q4XFHL');</script>
+<!-- End Google Tag Manager -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>お申込みありがとうございます｜電気チョイス</title>
+<meta name="description" content="無料相談のお申込みありがとうございます。担当者より追ってご連絡いたします。">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+/* ===== サンクスページ専用 ===== */
+.thanks-body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.thanks-main {
+  flex: 1;
+  background: linear-gradient(160deg, #0b1a4a 0%, #14266d 55%, #1d3590 100%);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 18px 56px;
+}
+.thanks-main::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('assets/FV_haikei.png') right bottom / cover no-repeat;
+  opacity: .42;
+  z-index: 0;
+}
+.thanks-main::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(11,26,74,.55) 0%, rgba(11,26,74,.2) 50%, rgba(11,26,74,.8) 100%);
+  z-index: 0;
+}
+.thanks-card {
+  position: relative;
+  z-index: 1;
+  background: #fff;
+  border-radius: 18px;
+  padding: 40px 24px 32px;
+  max-width: 360px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 12px 40px rgba(0,0,0,.3);
+}
+
+/* チェックマーク円 */
+.thanks-check {
+  width: 84px;
+  height: 84px;
+  margin: 0 auto 22px;
+  background: linear-gradient(to bottom, #FF9A4A, #FF5A00);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(255,90,0,.35);
+}
+.thanks-check svg {
+  display: block;
+}
+
+.thanks-label {
+  display: inline-block;
+  background: #FFD84A;
+  color: #061F54;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: .08em;
+  padding: 4px 16px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.thanks-title {
+  font-size: 24px;
+  font-weight: 900;
+  color: #061F54;
+  line-height: 1.4;
+  letter-spacing: .01em;
+  margin-bottom: 16px;
+}
+.thanks-title .em {
+  color: #FF5A00;
+}
+
+.thanks-text {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #3a4256;
+  line-height: 1.9;
+  margin-bottom: 24px;
+}
+
+/* 次のステップ案内 */
+.thanks-steps {
+  background: #EEF6FD;
+  border-radius: 12px;
+  padding: 16px 16px 14px;
+  margin-bottom: 24px;
+  text-align: left;
+}
+.thanks-steps-head {
+  font-size: 12px;
+  font-weight: 900;
+  color: #062B61;
+  text-align: center;
+  margin-bottom: 12px;
+  letter-spacing: .04em;
+}
+.thanks-steps ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.thanks-steps li {
+  display: grid;
+  grid-template-columns: 22px 1fr;
+  gap: 10px;
+  align-items: start;
+  font-size: 12px;
+  font-weight: 700;
+  color: #061F54;
+  line-height: 1.55;
+}
+.thanks-steps li .n {
+  width: 22px;
+  height: 22px;
+  background: #062B61;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 900;
+}
+.thanks-steps li .em {
+  color: #FF5A00;
+  font-weight: 900;
+}
+
+/* 戻るボタン */
+.thanks-back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: #fff;
+  color: #062B61;
+  font-size: 13px;
+  font-weight: 900;
+  border: 2px solid #062B61;
+  border-radius: 50px;
+  padding: 13px 28px;
+  letter-spacing: .02em;
+  transition: background .15s, color .15s;
+}
+.thanks-back:hover {
+  background: #062B61;
+  color: #fff;
+}
+.thanks-back .arrow { font-size: 15px; }
+
+/* 安心ミニ */
+.thanks-assure {
+  margin-top: 18px;
+  font-size: 11px;
+  color: #5A6577;
+  font-weight: 700;
+  line-height: 1.5;
+}
+</style>
+</head>
+<body class="thanks-body">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N2Q4XFHL"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- ===== HEADER ===== -->
+<header class="site-header">
+  <div class="header-left">
+    <p class="header-mini">店舗・法人の電気料金相談窓口</p>
+    <a href="index.html" class="logo">
+      <img src="assets/logo.png" alt="電気チョイス">
+    </a>
+  </div>
+</header>
+
+<main class="thanks-main">
+  <div class="thanks-card">
+    <div class="thanks-check">
+      <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+    </div>
+
+    <span class="thanks-label">送信完了</span>
+
+    <h2 class="thanks-title">
+      お申込み<br><span class="em">ありがとうございます</span>
+    </h2>
+
+    <p class="thanks-text">
+      無料相談のお申込みを受け付けました。<br>
+      担当者より追ってご連絡いたしますので、<br>
+      今しばらくお待ちください。
+    </p>
+
+    <div class="thanks-steps">
+      <p class="thanks-steps-head">＼ この後の流れ ／</p>
+      <ul>
+        <li>
+          <span class="n">1</span>
+          <span>担当者が内容を確認し、<span class="em">2〜3営業日以内</span>にご連絡します。</span>
+        </li>
+        <li>
+          <span class="n">2</span>
+          <span>現在のご契約状況をヒアリングのうえ、最適なプランをご提案します。</span>
+        </li>
+      </ul>
+    </div>
+
+    <a href="index.html" class="thanks-back">
+      <span class="arrow">‹</span>
+      トップページに戻る
+    </a>
+
+    <p class="thanks-assure">
+      ※ 直近の電気料金の請求書をご用意いただくと、<br>よりスムーズにご案内できます。
+    </p>
+  </div>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <img src="assets/logo.png" alt="電気チョイス" class="footer-logo">
+  <p class="footer-desc">電力契約の見直しに関する<br>緊急無料相談窓口</p>
+  <ul class="footer-links">
+    <li><a href="https://012grp.co.jp/policy" target="_blank" rel="noopener">プライバシーポリシー</a></li>
+    <li><a href="https://012grp.co.jp/company/corporate_profile" target="_blank" rel="noopener">運営会社</a></li>
+  </ul>
+  <p class="copyright">© 電気チョイス</p>
+</footer>
+
+</body>
+</html>
